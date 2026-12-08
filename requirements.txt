@@ -1,0 +1,10 @@
+# 界面
+streamlit>=1.36,<2
+# 模型调用（OpenAI 兼容协议，可接 DeepSeek / 通义千问 / OpenAI）
+openai>=1.40,<3
+# 知识库与检索
+pypdf>=4,<7
+jieba>=0.42,<1
+python-dotenv>=1.0,<2
+# 测试
+pytest>=8,<9
